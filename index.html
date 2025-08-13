@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satwik Garje - Full-Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__brand">
+                <a href="#home" class="nav__logo">Satwik Garje</a>
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#skills" class="nav__link">Skills</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#projects" class="nav__link">Projects</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="nav__controls">
+                <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+                    <span class="nav__toggle-icon"></span>
+                </button>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="theme-toggle__icon">🌙</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Satwik Garje</h1>
+                    <p class="hero__subtitle">Full-Stack Developer</p>
+                    <p class="hero__tagline">Building elegant solutions with code and coffee.</p>
+                    <a href="#contact" class="btn btn--primary hero__cta">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="about__container container">
+                <h2 class="section__title">About Me</h2>
+                <div class="about__content">
+                    <p class="about__text">I am a passionate developer with excellent skills in crafting web applications from concept to deployment. I love working across the stack and continuously learning new technologies.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <div class="skills__container container">
+                <h2 class="section__title">Skills</h2>
+                <div class="skills__content">
+                    <ul class="skills__list" id="skills-list">
+                        <!-- Skills will be populated by JavaScript -->
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <div class="projects__container container">
+                <h2 class="section__title">Projects</h2>
+                <div class="projects__grid" id="projects-grid">
+                    <!-- Projects will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="contact__container container">
+                <h2 class="section__title">Contact</h2>
+                <div class="contact__content">
+                    <p class="contact__text">Let's work together! Reach out to discuss your next project.</p>
+                    <div class="contact__info">
+                        <a href="mailto:satwikgarje2003@gmail.com" class="contact__email">
+                            <span class="contact__icon">📧</span>
+                            satvikgarje2003@gmail.com
+                        </a>
+                        <div class="contact__socials">
+                            <a href="https://github.com/SatwikG2003" target="_blank" class="contact__social" aria-label="GitHub Profile">
+                                <span class="contact__social-icon">🐙</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/satwik-garje-1742b5257/" target="_blank" class="contact__social" aria-label="LinkedIn Profile">
+                                <span class="contact__social-icon">💼</span>
+                            </a>
+                            <a href="https://twitter.com/satwikgarje" target="_blank" class="contact__social" aria-label="Twitter Profile">
+                                <span class="contact__social-icon">🐦</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <p class="footer__text">&copy; 2025 satwikgarje. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
