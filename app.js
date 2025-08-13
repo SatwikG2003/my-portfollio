@@ -11,7 +11,7 @@ const portfolioData = {
     {
       "title": "PowerPulse",
       "description": "Data Visualisation Dashboard for smart energy meters using iot gateway and azure cloud services",
-      "image": "img/Screenshot 2025-06-09 110400.png",
+      "image": "Screenshot 2025-06-09 110400.png",
       "live": "  ",
       "repo": "https://github.com/SatwikG2003/powerpulse.git"
     },
